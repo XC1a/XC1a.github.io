@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am currently a PhD student at Ruhr-Universität Bochum, advised by [Yuval Yarom](https://yuval.yarom.org/) and [Christof Paar](https://www.mpi-sp.org/paar).
+I am currently a PhD student at Ruhr-Universität Bochum, starting from January 2026, advised by [Yuval Yarom](https://yuval.yarom.org/) and [Christof Paar](https://www.mpi-sp.org/paar).
 
 I graduated as an M.E. student from Nanjing University ([NJU](https://www.nju.edu.cn/en/)).
 
@@ -18,6 +18,7 @@ Before this, I received my B.E. degree in Communication Engineering at Chongqing
    Fatemeh Khojasteh Dana, Mehmet Ali Cetin, **Xinrui Wang**, Andrew Butler, Yuval Yarom and Shahin Tajik
   <br>
   [[Paper](https://arxiv.org/pdf/2609.11442)]
+
 
 ### Journal
 
@@ -45,6 +46,13 @@ Before this, I received my B.E. degree in Communication Engineering at Chongqing
   <br>
   [[Paper](https://ieeexplore.ieee.org/document/10110921)] [[Github](https://github.com/XC1a/ProMiSE)]
 
+### Preprint
+
+- Randomized Caches in Hardware: Challenges and Trade-offs
+  <br>
+   **Xinrui Wang**, Pascal Kosak, Christof Paar, Daniel Genkin, Yuval Yarom, Anirban Chakraborty
+  <br>
+  [[Paper](https://arxiv.org/pdf/2611.00282)]
 
 ## Awards
 
