@@ -20,7 +20,12 @@ Before this, I received my B.E. degree in Communication Engineering at Chongqing
   [[Paper](https://arxiv.org/pdf/2609.11442)]
 
 
-### Journal
+### Journal/Preprint
+- Randomized Caches in Hardware: Challenges and Trade-offs
+  <br>
+   **Xinrui Wang**, Pascal Kosak, Christof Paar, Daniel Genkin, Yuval Yarom, Anirban Chakraborty
+  <br>
+  [[Paper](https://arxiv.org/pdf/2611.00282)]
 
 - **[TODAES25]** Resister: A Resilient Interposer Architecture for Chiplet to Mitigate Timing Side-Channel Attacks
   <br>
@@ -46,13 +51,6 @@ Before this, I received my B.E. degree in Communication Engineering at Chongqing
   <br>
   [[Paper](https://ieeexplore.ieee.org/document/10110921)] [[Github](https://github.com/XC1a/ProMiSE)]
 
-### Preprint
-
-- Randomized Caches in Hardware: Challenges and Trade-offs
-  <br>
-   **Xinrui Wang**, Pascal Kosak, Christof Paar, Daniel Genkin, Yuval Yarom, Anirban Chakraborty
-  <br>
-  [[Paper](https://arxiv.org/pdf/2611.00282)]
 
 ## Awards
 
