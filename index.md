@@ -51,6 +51,8 @@ Before this, I received my B.E. degree in Communication Engineering at Chongqing
   <br>
   [[Paper](https://ieeexplore.ieee.org/document/10110921)] [[Github](https://github.com/XC1a/ProMiSE)]
 
+## Professional Service
+**Journals:** IEEE TDSC
 
 ## Awards
 
